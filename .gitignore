@@ -1,0 +1,22 @@
+# PlatformIO
+.pio/
+.pioenvs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+build/
+*.bin
+*.elf
+*.hex
+
+# Logs
+*.log
