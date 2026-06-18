@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "generator": "KiCad EDA",
+  "generator_version": "7.0",
+  "uuid": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "paper": "A4",
+  "title_block": {
+    "title": "Futebol Substituição - Display Controller",
+    "company": "Raffikiz",
+    "rev": "1.0",
+    "date": "2024-01-15",
+    "source": "hardware/kicad/futebol-substituicao.kicad_sch",
+    "sheet": "1",
+    "sheets": "1",
+    "comment1": "ESP32 + LED Matrix 32x16 + Keypad 4x4",
+    "comment2": "Protótipo v1",
+    "comment3": "",
+    "comment4": ""
+  }
+}

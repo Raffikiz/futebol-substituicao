@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "generator": "KiCad EDA",
+  "generator_version": "7.0",
+  "uuid": "b2c3d4e5-f6a7-8901-bcde-f23456789012",
+  "sheet_instances": [
+    {
+      "path": "/",
+      "page": "1",
+      "uuid": "c3d4e5f6-a7b8-9012-cdef-345678901234"
+    }
+  ],
+  "sheets": [
+    {
+      "uuid": "c3d4e5f6-a7b8-9012-cdef-345678901234",
+      "name": "Main",
+      "file": "futebol-substituicao.kicad_sch",
+      "size": { "x": 1189000, "y": 841000 }
+    }
+  ]
+}
